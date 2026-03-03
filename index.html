@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal lessons</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            color: #1a1a1a;
+            background: #fff;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #111;
+        }
+        
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #111;
+            border-bottom: 2px solid #e5e5e5;
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.6rem 0.8rem;
+            text-align: left;
+        }
+        
+        th {
+            background: #f5f5f5;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background: #fafafa;
+        }
+        
+        .outcome-won {
+            color: #166534;
+            font-weight: 500;
+        }
+        
+        .outcome-lost {
+            color: #991b1b;
+        }
+        
+        .outcome-unknown {
+            color: #666;
+        }
+        
+        ul {
+            margin: 0 0 1.5rem 0;
+            padding-left: 0;
+            list-style: none;
+        }
+        
+        li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.75rem;
+            position: relative;
+        }
+        
+        li::before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            color: #666;
+        }
+        
+        .mistakes-list li::before {
+            content: "•";
+            font-weight: bold;
+        }
+        
+        .mistakes-list li {
+            padding-left: 1.25rem;
+        }
+        
+        strong {
+            font-weight: 600;
+        }
+        
+        .note {
+            background: #f9f9f9;
+            border-left: 3px solid #ddd;
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        
+        .partnership-section {
+            margin-left: 1rem;
+            padding-left: 1rem;
+            border-left: 3px solid #e0e0e0;
+        }
+        
+        .partnership-section h3 {
+            margin-top: 1rem;
+            color: #555;
+            font-size: 1rem;
+        }
+        
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e5e5e5;
+            font-size: 0.85rem;
+            color: #888;
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 1.5rem 1rem;
+            }
+            
+            h1 {
+                font-size: 1.6rem;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+            }
+            
+            table {
+                font-size: 0.8rem;
+            }
+            
+            th, td {
+                padding: 0.4rem 0.5rem;
+            }
+        }
+        
+        @media print {
+            body {
+                max-width: none;
+                padding: 0;
+            }
+            
+            h2 {
+                page-break-after: avoid;
+            }
+            
+            ul {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Proposal lessons</h1>
+    <p class="subtitle">A cheat sheet synthesized from 8 proposal retrospectives (2024-2025)</p>
+
+    <h2>Methods</h2>
+    <p>This document synthesizes findings from 8 proposal retrospectives, covering different outcomes, bid types, and partnership structures.</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Proposal</th>
+                <th>Outcome</th>
+                <th>Type</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Maryland ADEPT</td>
+                <td class="outcome-won">Won</td>
+                <td>Presentation/Interview</td>
+            </tr>
+            <tr>
+                <td>New Jersey QBL/ResX</td>
+                <td class="outcome-won">Won</td>
+                <td>Written Proposal</td>
+            </tr>
+            <tr>
+                <td>Colorado OIT</td>
+                <td class="outcome-lost">Lost</td>
+                <td>Written Proposal</td>
+            </tr>
+            <tr>
+                <td>Elias Law Group</td>
+                <td class="outcome-lost">Lost</td>
+                <td>Partnership</td>
+            </tr>
+            <tr>
+                <td>CDPH Bird Flu</td>
+                <td class="outcome-lost">Lost</td>
+                <td>Quick-Turn Quote</td>
+            </tr>
+            <tr>
+                <td>CDT Discovery & Advisory</td>
+                <td class="outcome-lost">Lost</td>
+                <td>Written Proposal</td>
+            </tr>
+            <tr>
+                <td>SPRUCE</td>
+                <td class="outcome-lost">Lost</td>
+                <td>Partnership</td>
+            </tr>
+            <tr>
+                <td>Austin TX</td>
+                <td class="outcome-unknown">Unknown</td>
+                <td>Written Proposal</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <p class="note">Items marked with <strong>*</strong> surfaced in 3+ retros and represent systemic patterns rather than one-off issues.</p>
+
+    <h2>Recurring mistakes</h2>
+    <p>Quick gut-check: are we falling into these again?</p>
+    <ul class="mistakes-list">
+        <li><strong>Pricing ownership is unclear.</strong> Make sure someone is explicitly responsible for pricing, and the team understands how pricing will be calculated.</li>
+        <li><strong>No internal page limit was set.</strong> When the RFP does not specify a page limit, impose one internally to prevent scope creep and editing chaos.</li>
+        <li><strong>Q&A prep was left until the morning of the interview.</strong> Schedule dedicated Q&A prep time early in the proposal timeline.</li>
+        <li><strong>Presentation ran over time.</strong> Plan presentations for 80-90% of the allotted time because people consistently go over.</li>
+        <li><strong>Reusable content did not exist.</strong> Writing up past projects takes significant time if documentation does not already exist.</li>
+        <li><strong>Team members were unavailable due to PTO, conferences, or competing project demands.</strong> Check capacity before committing to a proposal.</li>
+        <li><strong>Partner communications were filtered.</strong> When working with a prime, make sure Bloom is getting full client communications rather than summarized or interpreted versions.</li>
+        <li><strong>AI-generated content was not flagged.</strong> Editors need to know which content was AI-generated so they can edit with appropriate context.</li>
+    </ul>
+
+    <h2>Go/no-go decisions</h2>
+    <ul>
+        <li>The client has answered our essential questions. If they refuse to answer, reconsider the go decision.</li>
+        <li>We have written documentation (formal or informal) of what the client is looking for.</li>
+        <li>The scope of work represents a realistic stretch of Bloom's capabilities, not an exaggeration of what we can do.</li>
+        <li>The effort-to-value ratio makes sense. We should not have a 5-person proposal team for a $50,000 project.</li>
+        <li><strong>*</strong>The proposal team has actual capacity. Check for conflicts with PTO, conferences, or urgent project needs before committing.</li>
+    </ul>
+    
+    <div class="partnership-section">
+        <h3>For partnerships:</h3>
+        <ul>
+            <li>We have discussed our general pricing approach and philosophy with the partner.</li>
+            <li>We have clarified who owns pricing (Bloom or partner) and aligned on the pricing approach.</li>
+            <li>We have discussed rates, labor categories, and discount strategies early to ensure alignment on how staffing impacts pricing.</li>
+        </ul>
+    </div>
+
+    <h2>Kickoff and scoping</h2>
+    <ul>
+        <li>A proposal lead has been assigned. If they are new to the role, pair them with an experienced supporting lead or ensure the sponsor has capacity to actively support them.</li>
+        <li><strong>*</strong>Pricing ownership has been clarified. Someone is explicitly responsible for pricing, and the team understands how it will be calculated.</li>
+        <li>An internal page limit has been set if the RFP does not specify one. This prevents scope creep and editing chaos.</li>
+        <li>Q&A and interview prep have been scheduled into the timeline from day one, not treated as an afterthought.</li>
+        <li>A content inventory has been completed. The team knows what is reusable versus what needs to be written from scratch, and has flagged if significant new content is required.</li>
+        <li>David has reviewed the RFP and flagged any known risks or sections where Bloom is not strongest.</li>
+    </ul>
+    
+    <div class="partnership-section">
+        <h3>For partnerships:</h3>
+        <ul>
+            <li>All partners have access to proposal documentation, including the solicitation, amendments, bid volumes, and cost proposal.</li>
+            <li>We have agreed on how client communications will be shared with subs: directly or summarized, within 1 business day.</li>
+            <li>We have defined proposal team roles, responsibilities, and how team members will be supported.</li>
+            <li>We have defined how Bloom and partner teams will work together versus divide work and hand off.</li>
+            <li>Partners will collaborate across all phases of bid preparation, with scheduling done early and with care to reduce work outside of business hours.</li>
+            <li>We have agreed to disclose when content is AI-generated.</li>
+        </ul>
+    </div>
+
+    <h2>Writing</h2>
+    <ul>
+        <li>Writers have a clear green light to begin drafting, even if staffing is not finalized. Waiting for everything to be perfect costs valuable time.</li>
+        <li>Synchronous collaboration time has been scheduled. Pair writing and editing sessions save time compared to asynchronous back-and-forth.</li>
+        <li>AI-generated content is being flagged in comments so editors have context about how the content was created.</li>
+        <li>SMEs and ICs from across the company have been tapped for expertise. Proposal contributions should not be limited to BD regulars.</li>
+    </ul>
+    
+    <div class="partnership-section">
+        <h3>For partnerships:</h3>
+        <ul>
+            <li>We are monitoring whether the partner is filling their expected space or if Bloom needs to step up.</li>
+            <li>We have scheduled frequent synchronous check-ins with the partner. Default to more communication, not less.</li>
+            <li>All partners are openly communicating status, intel, progress, and blockers.</li>
+        </ul>
+    </div>
+
+    <h2>Review and editing</h2>
+    <ul>
+        <li>The draft has been confirmed ready before sending to peer review. If the draft is not ready, give writers more time rather than having reviewers look at incomplete work.</li>
+        <li>The proposal lead has done a full review before editing begins. This prevents editors from polishing content that will be restructured or cut.</li>
+        <li>Time has been built in for the editor and writer to work out edits together. Editing works better as collaboration than as a hand-off.</li>
+    </ul>
+
+    <h2>Presentation and interview</h2>
+    
+    <h3>Planning</h3>
+    <ul>
+        <li>The presentation is planned for 80-90% of the allotted time. Assume each presenter will go over by 1-2 minutes due to nerves and making connections in the moment.</li>
+        <li>We have asked the client (if allowed) who they would like to see during the presentation.</li>
+        <li>We have reviewed interviewer bios to anticipate their perspectives and concerns.</li>
+    </ul>
+    
+    <h3>Q&A prep</h3>
+    <ul>
+        <li>We have brainstormed predictable questions. Expect roughly one-third to be random, one-third about current events like AI, and one-third about weaknesses in the proposal.</li>
+        <li>We have practiced with someone playing the role of a tough or skeptical questioner.</li>
+        <li>We have prepared a compelling answer for known weaknesses. Do not hope evaluators will not ask about them.</li>
+    </ul>
+    
+    <h3>Framing</h3>
+    <ul>
+        <li>The presentation speaks to all evaluators, not just the friendly contact we know on the panel.</li>
+        <li>We have a clear explanation ready for what "software agnostic" means. Being agnostic is a deliberate choice, not a limitation or lack of technical knowledge.</li>
+        <li>We have a clear explanation ready for how Bloom supports clients as a services company rather than a product company. Be concrete about what that looks like.</li>
+    </ul>
+
+    <h2>Post-submission</h2>
+    <ul>
+        <li>The retro has been scheduled before we know the outcome. This avoids hindsight bias and lets the team share thoughts openly.</li>
+        <li>We plan to request client feedback after the decision, whether we win or lose.</li>
+    </ul>
+
+    <footer>
+        Last updated: March 2026
+    </footer>
+</body>
+</html>
